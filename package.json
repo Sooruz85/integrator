@@ -1,0 +1,14 @@
+{
+  "name": "integrator",
+  "version": "1.0.0",
+  "description": "Portfolio artistique avec Tailwind CSS",
+  "scripts": {
+    "build:css": "tailwindcss -i ./input.css -o ./style.css --minify",
+    "watch:css": "tailwindcss -i ./input.css -o ./style.css --minify --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0",
+    "postcss": "^8.4.0",
+    "autoprefixer": "^10.4.0"
+  }
+} 

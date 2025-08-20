@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio – Univers artistique</title>
+  <meta name="description" content="Découvrez mes dernières créations et contactez-moi pour un projet sur-mesure." />
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+</head>
+<body class="bg-[#FAF4EF] text-[#2B2B2B] antialiased">
+  <!-- Wrapper -->
+  <header class="bg-[#F3E3D9]">
+    <div class="max-w-7xl mx-auto px-4 py-6">
+      <nav class="flex items-center justify-between">
+        <a href="#" class="text-xl font-semibold tracking-wide">Mon Studio</a>
+        <button aria-label="Ouvrir le menu" class="md:hidden p-2 rounded-lg hover:bg-black/5 focus:outline-none focus:ring-2 focus:ring-[#CFAE98]">
+          <!-- icône burger simple -->
+          <span class="block w-6 h-[2px] bg-current mb-1"></span>
+          <span class="block w-6 h-[2px] bg-current mb-1"></span>
+          <span class="block w-6 h-[2px] bg-current"></span>
+        </button>
+        <ul class="hidden md:flex gap-6 text-sm">
+          <li><a class="hover:underline" href="#creations">Créations</a></li>
+          <li><a class="hover:underline" href="#contact">Contact</a></li>
+          <li><a class="hover:underline" href="#social">Suivez-nous</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="min-h-screen">
+    <!-- Hero -->
+    <section class="bg-[#F3E3D9]">
+      <div class="max-w-7xl mx-auto px-4 py-10 md:py-16 grid md:grid-cols-2 items-center gap-10">
+        <div class="order-2 md:order-1">
+          <h1 class="text-3xl md:text-5xl font-semibold leading-tight">Bienvenue dans mon <span class="italic">univers artistique</span></h1>
+          <p class="mt-4 text-sm md:text-base text-[#4A4A4A]">
+            Illustrations, tatouages, objets et visuels sur-mesure.
+          </p>
+          <a href="#creations" class="mt-6 inline-block rounded-xl bg-[#CFAE98] px-6 py-3 text-sm font-medium text-[#2B2B2B] shadow-sm hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[#CFAE98]">
+            Explorez
+          </a>
+        </div>
+        <div class="order-1 md:order-2">
+          <div class="aspect-[3/4] w-full max-w-sm mx-auto bg-white rounded-2xl border border-black/10 overflow-hidden">
+            <!-- Remplace l’URL par ton visuel Figma exporté -->
+            <img src="https://images.unsplash.com/photo-1553531888-a0a6190b6c1a?q=80&w=900&auto=format&fit=crop"
+                 alt="Illustration tête de mort style gravure"
+                 class="w-full h-full object-cover" loading="lazy" width="900" height="1200">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dernières créations -->
+    <section id="creations" class="py-10 md:py-14">
+      <div class="max-w-7xl mx-auto px-4">
+        <h2 class="text-2xl md:text-3xl font-semibold mb-4">Dernières créations</h2>
+
+        <!-- Rail horizontal -->
+        <div class="overflow-x-auto [-webkit-overflow-scrolling:touch]">
+          <ul class="flex gap-4 md:gap-6 min-w-max pr-4">
+            <!-- CARD -->
+            <!-- Duplique/alimente dynamiquement ces <li> -->
+            <li class="w-64 shrink-0 bg-[#E9D3C8] rounded-2xl border border-black/10 p-3">
+              <div class="aspect-[3/4] w-full bg-white rounded-xl overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1549880338-65ddcdfd017b?q=80&w=800&auto=format&fit=crop"
+                     alt="Composition graphique abstraite" class="w-full h-full object-cover" loading="lazy">
+              </div>
+              <div class="mt-3">
+                <div class="flex items-start justify-between gap-2">
+                  <h3 class="text-sm font-medium">“Évasion Nocturne”</h3>
+                  <button class="text-xs underline hover:no-underline">Select</button>
+                </div>
+                <p class="mt-2 text-xs text-[#4A4A4A] line-clamp-3">
+                  Un ciel étoilé au profond silence à peine troublé… une œuvre qui invite à la contemplation apaisante.
+                </p>
+              </div>
+            </li>
+
+            <li class="w-64 shrink-0 bg-[#E9D3C8] rounded-2xl border border-black/10 p-3">
+              <div class="aspect-[3/4] w-full bg-white rounded-xl overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=800&auto=format&fit=crop"
+                     alt="Dessin en noir et blanc style gravure" class="w-full h-full object-cover" loading="lazy">
+              </div>
+              <div class="mt-3">
+                <div class="flex items-start justify-between gap-2">
+                  <h3 class="text-sm font-medium">“Évasion Nocturne”</h3>
+                  <button class="text-xs underline hover:no-underline">Select</button>
+                </div>
+                <p class="mt-2 text-xs text-[#4A4A4A] line-clamp-3">
+                  Une gravure détaillée qui joue sur les contrastes et les lignes.
+                </p>
+              </div>
+            </li>
+
+            <li class="w-64 shrink-0 bg-[#E9D3C8] rounded-2xl border border-black/10 p-3">
+              <div class="aspect-[3/4] w-full bg-white rounded-xl overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1528892952291-009c663ce843?q=80&w=800&auto=format&fit=crop"
+                     alt="Sculpture ou objet circulaire sur fond décoratif" class="w-full h-full object-cover" loading="lazy">
+              </div>
+              <div class="mt-3">
+                <div class="flex items-start justify-between gap-2">
+                  <h3 class="text-sm font-medium">“Évasion Nocturne”</h3>
+                  <button class="text-xs underline hover:no-underline">Select</button>
+                </div>
+                <p class="mt-2 text-xs text-[#4A4A4A] line-clamp-3">
+                  Un objet singulier qui capte la lumière et les regards.
+                </p>
+              </div>
+            </li>
+
+            <li class="w-64 shrink-0 bg-[#E9D3C8] rounded-2xl border border-black/10 p-3">
+              <div class="aspect-[3/4] w-full bg-white rounded-xl overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1546539782-6fc531453083?q=80&w=800&auto=format&fit=crop"
+                     alt="Composition minimaliste noir & blanc" class="w-full h-full object-cover" loading="lazy">
+              </div>
+              <div class="mt-3">
+                <div class="flex items-start justify-between gap-2">
+                  <h3 class="text-sm font-medium">“Évasion Nocturne”</h3>
+                  <button class="text-xs underline hover:no-underline">Select</button>
+                </div>
+                <p class="mt-2 text-xs text-[#4A4A4A] line-clamp-3">
+                  Minimalisme et contraste pour une présence forte.
+                </p>
+              </div>
+            </li>
+
+            <li class="w-64 shrink-0 bg-[#E9D3C8] rounded-2xl border border-black/10 p-3">
+              <div class="aspect-[3/4] w-full bg-white rounded-xl overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1553531888-a0a6190b6c1a?q=80&w=800&auto=format&fit=crop"
+                     alt="Portrait graphique stylisé" class="w-full h-full object-cover" loading="lazy">
+              </div>
+              <div class="mt-3">
+                <div class="flex items-start justify-between gap-2">
+                  <h3 class="text-sm font-medium">“Évasion Nocturne”</h3>
+                  <button class="text-xs underline hover:no-underline">Select</button>
+                </div>
+                <p class="mt-2 text-xs text-[#4A4A4A] line-clamp-3">
+                  Portrait stylisé, lignes franches et énergie graphique.
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formulaire Contact -->
+    <section id="contact" class="bg-[#F3E3D9] py-10 md:py-14">
+      <div class="max-w-3xl mx-auto px-4">
+        <h2 class="text-2xl md:text-3xl font-semibold mb-6">Envie d’un projet sur-mesure ?</h2>
+
+        <form class="grid grid-cols-1 md:grid-cols-2 gap-4" action="#" method="POST" novalidate>
+          <div class="flex flex-col">
+            <label for="nom" class="text-sm mb-1">Nom</label>
+            <input id="nom" name="nom" autocomplete="family-name" required
+                   class="rounded-xl border border-black/10 bg-white px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#CFAE98]" placeholder="Votre nom" />
+          </div>
+          <div class="flex flex-col">
+            <label for="prenom" class="text-sm mb-1">Prénom</label>
+            <input id="prenom" name="prenom" autocomplete="given-name" required
+                   class="rounded-xl border border-black/10 bg-white px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#CFAE98]" placeholder="Votre prénom" />
+          </div>
+          <div class="flex flex-col md:col-span-2">
+            <label for="email" class="text-sm mb-1">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required
+                   class="rounded-xl border border-black/10 bg-white px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#CFAE98]" placeholder="vous@exemple.com" />
+          </div>
+          <div class="flex flex-col md:col-span-2">
+            <label for="message" class="text-sm mb-1">Message</label>
+            <textarea id="message" name="message" rows="4" required
+                      class="rounded-xl border border-black/10 bg-white px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#CFAE98]" placeholder="Parlez-moi de votre projet…"></textarea>
+          </div>
+          <div class="md:col-span-2">
+            <button type="submit"
+                    class="w-full md:w-auto rounded-xl bg-[#CFAE98] px-6 py-3 text-sm font-medium text-[#2B2B2B] shadow-sm hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[#CFAE98]">
+              Submit
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="social" class="bg-[#F3E3D9]/80">
+    <div class="max-w-7xl mx-auto px-4 py-8">
+      <h3 class="text-lg font-medium mb-3">Suivez-nous</h3>
+      <ul class="flex items-center gap-4">
+        <li><a class="underline hover:no-underline" href="#" aria-label="Instagram">Instagram</a></li>
+        <li><a class="underline hover:no-underline" href="#" aria-label="Facebook">Facebook</a></li>
+        <li><a class="underline hover:no-underline" href="#" aria-label="TikTok">TikTok</a></li>
+        <li><a class="underline hover:no-underline" href="#" aria-label="YouTube">YouTube</a></li>
+        <li><a class="underline hover:no-underline" href="#" aria-label="Behance">Behance</a></li>
+      </ul>
+      <p class="mt-4 text-xs text-[#4A4A4A]">&copy; <span id="year"></span> Mon Studio — Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
